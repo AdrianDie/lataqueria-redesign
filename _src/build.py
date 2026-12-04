@@ -219,7 +219,7 @@ def mega(ctx, label):
                   f'<ul class="mega-rows">{rows}</ul><a class="mega-more" href="{more[0]}">{more[1]} →</a></div>')
     offers = (f'<a class="mega-offer" href="{href(ctx,"buffet")}"><img src="{R}assets/img/bord-tacos-480.webp" alt="" loading="lazy" width="80" height="80"><span><strong>Taco buffet <b>449,-</b></strong><small>{"Mandag til torsdag" if no else "Monday to Thursday"}</small></span></a>'
               f'<a class="mega-offer" href="{mp}#party-mix"><img src="{R}assets/img/delemeny-480.webp" alt="" loading="lazy" width="80" height="80"><span><strong>{"5-retters delemeny" if no else "5-course sharing menu"} <b>550,-</b></strong><small>{"Til deling, per person" if no else "For sharing, per person"}</small></span></a>'
-              f'<a class="mega-offer" href="{GIFT}" target="_blank" rel="noopener"><img src="{R}assets/img/churros-dip-480.webp" alt="" loading="lazy" width="80" height="80"><span><strong>{"Gavekort" if no else "Gift cards"}</strong><small>{"Gi bort en smakebit av Mexico" if no else "Give a taste of Mexico"}</small></span></a>')
+              f'<a class="mega-offer" href="{GIFT}" target="_blank" rel="noopener"><img src="{R}assets/img/spread-3-480.webp" alt="" loading="lazy" width="80" height="80"><span><strong>{"Gavekort" if no else "Gift cards"}</strong><small>{"Gi bort en smakebit av Mexico" if no else "Give a taste of Mexico"}</small></span></a>')
     cur = ' aria-current="page"' if ctx["key"] == "menu" else ""
     return (f'<div class="mega-wrap"><a class="mega-trigger" href="{mp}"{cur} aria-haspopup="true">{label}<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg></a>'
             f'<div class="mega"><div class="mega-col"><p class="mega-h">{"Mat" if no else "Food"}</p><ul class="mega-cats">{cols["food"]}</ul>'
@@ -368,7 +368,7 @@ def restaurant_schema():
      "@context": "https://schema.org", "@type": "Restaurant", "@id": SITE + "#restaurant",
      "name": "La Taqueria", "legalName": "Mamacita Restaurant og Bar AS", "slogan": "Taco to the people",
      "url": SITE,
-     "image": [SITE + "assets/img/bartender.webp", SITE + "assets/img/taco-hand.webp", SITE + "assets/img/loaded-nachos.webp"],
+     "image": [SITE + "assets/img/tostada.webp", SITE + "assets/img/tacos-kjott.webp", SITE + "assets/img/loaded-nachos.webp"],
      "logo": SITE + "assets/img/logo-badge.webp",
      "telephone": "+4740318407", "email": MAIL,
      "servesCuisine": ["Mexican", "Tacos"], "priceRange": "$$",
@@ -443,7 +443,7 @@ def menu_schema(lang, menu):
 # ---------- sider ----------
 def page_home(ctx):
     no = ctx["lang"] == "no"; t = T[ctx["lang"]]; R = ctx["R"]
-    ctx["preload"] = "tacos-rodlok"
+    ctx["preload"] = "tostada"
     title = "La Taqueria | Meksikansk restaurant i Bergen" if no else "La Taqueria | Mexican restaurant in Bergen"
     desc = ("Autentisk meksikansk restaurant i Engen 8, Bergen. Tacos, burritos, fajitas og taco buffet mandag til torsdag. Book bord, eller bestill levering med Wolt."
             if no else "Authentic Mexican restaurant at Engen 8 in Bergen. Tacos, burritos, fajitas and an all-you-can-eat taco buffet Monday to Thursday. Book a table or order on Wolt.")
@@ -459,26 +459,26 @@ def page_home(ctx):
     ]
     whyh = "".join(f'<div class="card">{I[i]}<h3>{h}</h3><p>{p}</p></div>' for i, h, p in why)
     sm = [("loaded-nachos", "Nachos de la Casa", "155,-", "Cheddarsaus, guacamole, syltet rødløk og salsa." if no else "Cheddar sauce, guacamole, pickled red onion and salsa."),
-          ("taco-hand", "Al Pastor", "281,-", "Marinert svinekjøtt, ananas, hvitløk og guacamole." if no else "Marinated pork, pineapple, garlic and guacamole."),
+          ("tacos-kjott", "Al Pastor", "281,-", "Marinert svinekjøtt, ananas, hvitløk og guacamole." if no else "Marinated pork, pineapple, garlic and guacamole."),
           ("shrimp-tostada", "Ceviche", "265,-", "Argentinske reker, avokado, lime og ají, med nachos." if no else "Argentinian prawns, avocado, lime and ají, with nachos.")]
     smh = "".join(f'<article class="dish">{img(ctx, n, "(max-width:560px) 100vw, (max-width:900px) 50vw, 400px")}<div><h3>{h} <span>{p}</span></h3><p>{d}</p></div></article>' for n, h, p, d in sm)
     offers = [
       (href(ctx, "catering"), "spread-2", "Catering" , "Tacobokser og delemenyer til bedriftsfest, bursdag og bryllup. Hent selv eller få det levert." if no else "Taco boxes and sharing menus for office parties, birthdays and weddings. Pick up or have it delivered.", "Se cateringmenyen" if no else "See catering", False),
       (href(ctx, "menu", "#party-mix"), "delemeny", "5-retters delemeny" if no else "5-course sharing menu", "Nachos, to typer taco, fajitas, enchiladas og Crema Catalana. 550,- per person." if no else "Nachos, two kinds of taco, fajitas, enchiladas and Crema Catalana. 550,- per person.", "Se menyen" if no else "See the menu", False),
-      (GIFT, "churros-dip", "Gavekort" if no else "Gift cards", "En smakebit av Mexico til noen som fortjener det." if no else "A taste of Mexico for someone who deserves it.", "Kjøp gavekort" if no else "Buy a gift card", True),
+      (GIFT, "spread-3", "Gavekort" if no else "Gift cards", "En smakebit av Mexico til noen som fortjener det." if no else "A taste of Mexico for someone who deserves it.", "Kjøp gavekort" if no else "Buy a gift card", True),
     ]
     offh = ""
     for u, im, h, p, more, external in offers:
         tgt = f' target="_blank" rel="noopener"' if external else ""
         nt = f'<span class="visually-hidden">{t["newtab"]}</span>' if external else ""
         offh += f'<a class="offer" href="{u}"{tgt}>{img(ctx, im, "(max-width:900px) 100vw, 400px")}<div><h3>{h}</h3><p>{p}</p><span class="more">{more} →{nt}</span></div></a>'
-    gal = ["tacos-rodlok", "grillrett", "bord-tacos", "nachos-chili", "delemeny", "nachos-kjott", "tacos-kjott", "tostada"]
+    gal = ["tacos-rodlok", "grillrett", "bord-tacos", "nachos-chili", "delemeny", "nachos-kjott", "tacos-kjott", "clean-tostadas"]
     galh = "".join(img(ctx, g, "(max-width:900px) 50vw, 300px") for g in gal)
     about_id = "om-oss" if no else "about"
     body = f'''
 <main id="main">
 <section class="hero">
- <div class="hero-media" data-video="{R}assets/img/hero.mp4">{img(ctx, "tacos-rodlok", eager=True, alt="")}</div>
+ <div class="hero-media" data-video="{R}assets/img/hero.mp4">{img(ctx, "tostada", eager=True, alt="")}</div>
  <div class="wrap hero-grid">
   <div>
    <h1>{"Meksikansk restaurant i Bergen" if no else "Mexican restaurant in Bergen"}</h1>
@@ -504,7 +504,7 @@ def page_home(ctx):
    <p class="badge-line">{I["award"]}{"Kåret til Bergens beste taco-restaurant" if no else "Named the best taco restaurant in Bergen"}</p>
    <div class="btn-row">{ext(BOOK, t["book"], ctx)}<a class="btn btn-ghost" href="{TEL}">{t["call"]}: {TEL_SHOW}</a></div>
   </div>
-  <div class="photo-pair">{img(ctx, "taco-chili", "(max-width:860px) 50vw, 300px")}{img(ctx, "bartender-bar", "(max-width:860px) 50vw, 300px")}</div>
+  <div class="photo-pair">{img(ctx, "nachos-salsa", "(max-width:860px) 50vw, 300px")}{img(ctx, "bartender-bar", "(max-width:860px) 50vw, 300px")}</div>
  </div>
 </section>
 
@@ -562,7 +562,7 @@ def page_home(ctx):
 </main>
 <aside class="promo" id="promo" hidden aria-label="{"Ukens tilbud" if no else "This week's offer"}">
  <button class="promo-close" type="button" aria-label="{"Lukk" if no else "Close"}">×</button>
- <div class="promo-in">{img(ctx, "taco-hand", "96px", alt="")}<div>
+ <div class="promo-in">{img(ctx, "bord-tacos", "96px", alt="")}<div>
   <strong>Taco buffet 449,-</strong>
   <p>{"Spis så mye du vil i 2 timer, mandag til torsdag." if no else "All you can eat for 2 hours, Monday to Thursday."}</p>
   <a class="link" href="{href(ctx,"buffet")}">{"Les mer" if no else "Read more"} →</a>
@@ -643,7 +643,7 @@ def page_buffet(ctx):
    <li>{"Smakfulle nachos" if no else "Flavourful nachos"}</li>
   </ul>
  </div>
- <div class="photo-pair">{img(ctx, "taco-hand", "(max-width:860px) 50vw, 300px")}{img(ctx, "loaded-nachos", "(max-width:860px) 50vw, 300px")}</div>
+ <div class="photo-pair">{img(ctx, "spread-avocado", "(max-width:860px) 50vw, 300px")}{img(ctx, "loaded-nachos", "(max-width:860px) 50vw, 300px")}</div>
 </div></section>
 <section class="section" style="padding-top:0"><div class="wrap">
  <div class="cards">
@@ -713,7 +713,7 @@ def page_catering(ctx):
  <h2>{"Vanlige spørsmål" if no else "Frequently asked questions"}</h2>
  {faq_html(qas)}
 </div></section>
-<section class="section" style="padding-top:0"><div class="wrap"><div class="gallery">{"".join(img(ctx, g, "(max-width:900px) 50vw, 300px") for g in ["spread-1","loaded-nachos","shrimp-tostada","nachos-salsa","spread-avocado","taco-hand","cocktail","churros"])}</div></div></section>
+<section class="section" style="padding-top:0"><div class="wrap"><div class="gallery">{"".join(img(ctx, g, "(max-width:900px) 50vw, 300px") for g in ["spread-1","loaded-nachos","shrimp-tostada","nachos-salsa","spread-avocado","tacos-rodlok","cocktail","churros"])}</div></div></section>
 {visit(ctx)}
 {cta(ctx, "Planlegger du et arrangement?" if no else "Planning an event?", "Ring oss eller send en e-post, så setter vi sammen maten." if no else "Call or email us and we will put the food together.")}
 </main>'''
