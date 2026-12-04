@@ -1,0 +1,10 @@
+# Cloudflare Pages: permanente videresendinger (Grubles tiltak 4, steg D punkt 5)
+/menu/                       /en/menu/  301
+/sample-page/                /          301
+/uncategorized/hello-world/  /          301
+/hero-test.html              /          301
+/_src/*                      /          301
+# Gamle bildeadresser (delingsbilder og Google Bilder) -> nye filer
+/images/hero-bg.webp         /assets/img/bartender.webp  301
+/images/favicon-300x300.png  /assets/img/favicon.png     301
+/images/:file                /assets/img/:file           301
