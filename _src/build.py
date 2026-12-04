@@ -481,7 +481,6 @@ def page_home(ctx):
  <div class="hero-media" data-video="{R}assets/img/hero.mp4">{img(ctx, "bartender", eager=True, alt="")}</div>
  <div class="wrap hero-grid">
   <div>
-   <span class="eyebrow">Taco to the people</span>
    <h1>{"Meksikansk restaurant i Bergen" if no else "Mexican restaurant in Bergen"}</h1>
    <p class="tagline">{"Ekte tacos, burritos og cocktails i Engen 8. Book bord, eller få maten rett hjem." if no else "Real tacos, burritos and cocktails at Engen 8. Book a table, or get the food delivered."}</p>
    <div class="btn-row">{ext(BOOK, t["book"], ctx)}<a class="btn btn-ghost" href="{href(ctx,"menu")}">{t["seemenu"]}{I["arrow"]}</a></div>
