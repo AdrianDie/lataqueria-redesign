@@ -161,7 +161,7 @@ def head(ctx, title, desc, schema=None, image="assets/img/delemeny.webp"):
     if ctx.get("preload"):
         n = ctx["preload"]; w, _ = dims(n + ".webp")
         preload = (f'<link rel="preload" as="image" href="{R}assets/img/{n}.webp" '
-                   f'imagesrcset="{R}assets/img/{n}-480.webp 480w, {R}assets/img/{n}-800.webp 800w, {R}assets/img/{n}.webp {w}w" imagesizes="100vw" fetchpriority="high">')
+                   f'imagesrcset="{R}assets/img/{n}-480.webp 480w, {R}assets/img/{n}.webp {w}w" imagesizes="100vw" fetchpriority="high">')
     return f'''<!doctype html>
 <html lang="{"nb" if lang=="no" else "en"}">
 <head>
@@ -443,7 +443,7 @@ def menu_schema(lang, menu):
 # ---------- sider ----------
 def page_home(ctx):
     no = ctx["lang"] == "no"; t = T[ctx["lang"]]; R = ctx["R"]
-    ctx["preload"] = "bartender"
+    ctx["preload"] = "tacos-rodlok"
     title = "La Taqueria | Meksikansk restaurant i Bergen" if no else "La Taqueria | Mexican restaurant in Bergen"
     desc = ("Autentisk meksikansk restaurant i Engen 8, Bergen. Tacos, burritos, fajitas og taco buffet mandag til torsdag. Book bord, eller bestill levering med Wolt."
             if no else "Authentic Mexican restaurant at Engen 8 in Bergen. Tacos, burritos, fajitas and an all-you-can-eat taco buffet Monday to Thursday. Book a table or order on Wolt.")
@@ -478,7 +478,7 @@ def page_home(ctx):
     body = f'''
 <main id="main">
 <section class="hero">
- <div class="hero-media" data-video="{R}assets/img/hero.mp4">{img(ctx, "bartender", eager=True, alt="")}</div>
+ <div class="hero-media" data-video="{R}assets/img/hero.mp4">{img(ctx, "tacos-rodlok", eager=True, alt="")}</div>
  <div class="wrap hero-grid">
   <div>
    <h1>{"Meksikansk restaurant i Bergen" if no else "Mexican restaurant in Bergen"}</h1>
