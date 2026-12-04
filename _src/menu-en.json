@@ -1,0 +1,609 @@
+[
+ {
+  "group": "Main courses",
+  "title": "Starters",
+  "items": [
+   {
+    "name": "Ceviche",
+    "price": "265,-",
+    "desc": "Argentinian prawns, red onion, tomato, avocado, lime, coriander, ají, salt, pepper and nachos. Allergens : Shellfish (1), gluten (2)"
+   },
+   {
+    "name": "Tentempié de Scampis",
+    "price": "135,-",
+    "desc": "Five tenderised prawns served with our homemade mango sauce. Allergens : Shellfish (1)"
+   },
+   {
+    "name": "Nachos de la Casa",
+    "price": "155,-",
+    "desc": "Nachos, cheddar sauce, homemade guacamole, pickled red onion, lime, coriander and salsa. Allergens : Milk (2)"
+   },
+   {
+    "name": "Nachos Pico de Gallo",
+    "price": "139,-",
+    "desc": "Classic nachos with traditional Mexican vegetables: tomato, onion, coriander, lime, salt, oil and vinegar. Allergens : None"
+   }
+  ]
+ },
+ {
+  "group": "Main courses",
+  "title": "Tacos",
+  "items": [
+   {
+    "name": "Veggie",
+    "price": "267,-",
+    "desc": "Beans and chickpeas, salsa de la casa, mozzarella, guacamole, pickled red onion, red pepper, lime and coriander. Allergens : Milk (2)"
+   },
+   {
+    "name": "Al pastor",
+    "price": "281,-",
+    "desc": "Marinated pork with garlic, pineapple, mozzarella, guacamole, lime and coriander. Allergens : Milk (2)"
+   },
+   {
+    "name": "Polo loco",
+    "price": "281,-",
+    "desc": "Shredded chicken, bell pepper, mozzarella, salsa de la casa, guacamole, pickled red onion, red pepper, lime and coriander. Allergens : Milk (2)"
+   },
+   {
+    "name": "Chorizo",
+    "price": "291,-",
+    "desc": "Spanish chorizo, mozzarella, salsa de la casa, guacamole, pickled red onion, red pepper, sour cream, lime and coriander. Allergens : Milk (2)"
+   },
+   {
+    "name": "Cochinita de Pibil",
+    "price": "291,-",
+    "desc": "Pulled beef, salsa de la casa, pickled red onion, red pepper, mozzarella, guacamole, lime and coriander. Allergens : Milk (2)"
+   },
+   {
+    "name": "Carnitas",
+    "price": "291,-",
+    "desc": "Pulled pork, salsa de la casa, mozzarella, garlic, pineapple, red pepper, guacamole, lime and coriander. Allergens : Milk (2)"
+   },
+   {
+    "name": "Gambas",
+    "price": "287,-",
+    "desc": "Tender prawns with mango salsa, mozzarella, pickled red onion, sour cream, lime and coriander. Allergens : Shellfish (1), milk (2)"
+   }
+  ]
+ },
+ {
+  "group": "Main courses",
+  "title": "Taco Buffet",
+  "items": [
+   {
+    "name": "All you can eat",
+    "price": "449,-",
+    "desc": "Enjoy unlimited tacos for 2 hours!\nChoose from our varied selection of juicy meat and vegetarian tacos,\nfresh salsas, guacamole and tasty nachos.\nAvailable Monday to Thursday! Only NOK 449,- per person"
+   }
+  ]
+ },
+ {
+  "group": "Main courses",
+  "title": "Party Mix",
+  "items": [
+   {
+    "name": "12 Tacos",
+    "price": "1199,-",
+    "desc": "A tasty combination\nof our best tacos!\nIncludes:\n2 x Al Pastor\n2 x Pollo Loco\n2 x Chorizo\n2 x Cochinita de Pibil\n2 x Carnitas\n2 x Gambas"
+   },
+   {
+    "name": "8 Quesadillas",
+    "price": "999,-",
+    "desc": "A tasty combination\nof our best quesadillas!\nIncludes:\n2 x Pollo Loco Quesadilla\n2 x Cochinita de Pibil Quesadilla\n2 x Carnitas Quesadilla\n2 x Al Pastor Quesadilla"
+   },
+   {
+    "name": "5-course sharing menu",
+    "price": "550,-",
+    "desc": "550,- per person\n(min. 2 people)\nNachos de la casa\nServed with salsa, guacamole,\ncheddar dip and pico de gallo\n– a perfect start to the evening.\nTwo kinds of taco per person\nA selection of our most popular\nvarieties, full of authentic\nMexican flavours.\nFajitas platter for two\nSizzling hot fajitas with sides and fresh vegetables\n– made for sharing.\nEnchiladas for two\nJuicy, flavourful enchiladas\ngratinated with cheese.\nCrema Catalana\nOur own creamy dessert with\nhints of citrus and caramel."
+   }
+  ]
+ },
+ {
+  "group": "Main courses",
+  "title": "Burritos",
+  "items": [
+   {
+    "name": "Veggie",
+    "price": "257,-",
+    "desc": "Beans and chickpeas, salsa de la casa, mozzarella, guacamole, pickled red onion, red pepper, lime and coriander. Allergens : Milk (2), gluten (5)"
+   },
+   {
+    "name": "Polo loco",
+    "price": "277,-",
+    "desc": "Shredded chicken, bell pepper, mozzarella, salsa de la casa, guacamole, pickled red onion, red pepper, lime and coriander. Allergens : Milk (2), gluten (5)"
+   },
+   {
+    "name": "Al pastor",
+    "price": "277,-",
+    "desc": "Marinated pork, garlic, pineapple, mozzarella, guacamole, lime and coriander. Allergens : Milk (2), gluten (5)"
+   },
+   {
+    "name": "Al pastor special",
+    "price": "307,-",
+    "desc": "Marinated pork, garlic, pineapple, mozzarella, guacamole, lime, coriander and bacon. Allergens : Milk (2), gluten (5)"
+   },
+   {
+    "name": "Cochinita de Pibil",
+    "price": "287,-",
+    "desc": "Pulled beef, salsa de la casa, pickled red onion, red pepper, mozzarella, guacamole, lime and coriander. Allergens : Milk (2), gluten (5)"
+   }
+  ]
+ },
+ {
+  "group": "Main courses",
+  "title": "Quesadillas",
+  "items": [
+   {
+    "name": "Veggie",
+    "price": "258,-",
+    "desc": "Filled quesadillas with mozzarella, a mix of beans and chickpeas, house sauce, red onion, lime and coriander. Allergens : Milk (2), gluten (5)"
+   },
+   {
+    "name": "Polo loco",
+    "price": "284,-",
+    "desc": "Shredded chicken, mozzarella, salsa de la casa, pickled red onion, red pepper, lime and coriander. Allergens : Milk (2), gluten (5)"
+   },
+   {
+    "name": "Cochinita de Pibil",
+    "price": "284,-",
+    "desc": "Pulled beef, salsa de la casa, pickled red onion, red pepper, mozzarella, lime and coriander. Allergens : Milk (2), gluten (5)"
+   },
+   {
+    "name": "Carnitas",
+    "price": "284,-",
+    "desc": "Pulled pork, salsa de la casa, mozzarella, pineapple, garlic, red pepper, lime and coriander. Allergens : Milk (2), gluten (5)"
+   },
+   {
+    "name": "Al pastor",
+    "price": "284,-",
+    "desc": "Marinated pork with garlic, pineapple, mozzarella, lime and coriander. Allergens : Milk (2), gluten (5)"
+   }
+  ]
+ },
+ {
+  "group": "Main courses",
+  "title": "House specials",
+  "items": [
+   {
+    "name": "Vegitas",
+    "price": "245,-",
+    "desc": "Grilled, marinated chickpeas and beans, served with salsa and guacamole (V).\nAllergens : Milk (2)"
+   },
+   {
+    "name": "Fajitas",
+    "price": "399,-",
+    "desc": "Chicken, chorizo, beef, red onion, bell pepper, guacamole, chipotle mayo, Salsa de la Casa, 3 tortillas Allergens : Milk (2)"
+   },
+   {
+    "name": "Nachos Cochinita de Pibil",
+    "price": "295,-",
+    "desc": "Pulled beef, Salsa de la Casa, cheddar cheese, pickled red onion, red bell pepper, mozzarella, guacamole, lime and coriander. Allergens : Milk (2)"
+   },
+   {
+    "name": "Nachos Carnitas",
+    "price": "285,-",
+    "desc": "Pulled pork with Salsa de la Casa,\ncheddar cheese, mozzarella, garlic,\npineapple, red bell pepper, guacamole,\nlime and coriander. Allergens : Milk (2)"
+   },
+   {
+    "name": "Enchiladas (Chorizo / Vegetarian)",
+    "price": "305,-",
+    "desc": "Oven-baked corn tortillas filled with\nspiced chorizo or mixed vegetables, topped with cheese and salsa.\nServed with guacamole, grilled\nbell pepper and onion, and salsa (mild or\nspicy).\nAllergens : Milk (2)\n(Gluten-free – contains no wheat\nwhen made with 100 % corn tortillas)"
+   },
+   {
+    "name": "Entrecôte",
+    "price": "399,-",
+    "desc": "Grilled entrecôte served\nMexican style with:\nChoose between mild or spicy salsa,\nchipotle mayo, grilled bell pepper and onion,\nguacamole and 3 corn tortillas.\nAllergens : Egg, milk (2)"
+   },
+   {
+    "name": "Entrecôte Taco",
+    "price": "339,-",
+    "desc": "Juicy entrecôte served in soft tortillas,\ntopped with fresh vegetables,\nguacamole, house salsa and our\nsignature sauce. A rich and flavourful\ntaco experience.\nAllergens : milk (2)"
+   }
+  ]
+ },
+ {
+  "group": "Dessert",
+  "title": "Dessert",
+  "items": [
+   {
+    "name": "Churros with Nutella",
+    "price": "129,-",
+    "desc": "Crispy, freshly fried churros served with warm\nNutella. A sweet finish with crunch!\nAllergens : Egg, milk (2), gluten (5), hazelnuts"
+   },
+   {
+    "name": "Crema Catalana",
+    "price": "159,-",
+    "desc": "Spanish cream dessert with a caramelised\nsugar crust and notes of orange and\ncinnamon – our take on crème brûlée.\nAllergens : Egg, milk (2)"
+   }
+  ]
+ },
+ {
+  "group": "Drinks",
+  "title": "Wine/Prosecco",
+  "items": [
+   {
+    "name": "T-Rizzi Prosecco Brut",
+    "price": "120 - 602",
+    "desc": "Sparkling · Veneto, Italy\nGlass 120 / Bottle 602"
+   },
+   {
+    "name": "Codorníu Cava Brut Ecológico",
+    "price": "143 - 714",
+    "desc": "Sparkling · Catalonia, Spain\nGlass 143 / Bottle 714"
+   },
+   {
+    "name": "Calles Jazz Riesling",
+    "price": "132 - 660",
+    "desc": "White wine · Rheingau, Germany – 2024\nGlass 132 / Bottle 660"
+   },
+   {
+    "name": "Quinta do Regueiro Alvarinho Reserva",
+    "price": "177 - 886",
+    "desc": "White wine · Dão, Portugal – 2024\nGlass 177 / Bottle 886"
+   },
+   {
+    "name": "Baron de Ley Lágrima Rosé",
+    "price": "152 - 760",
+    "desc": "Rosé wine · Rioja, Spain – 2025\nGlass 152 / Bottle 760"
+   },
+   {
+    "name": "El Coto Crianza",
+    "price": "105 - 526",
+    "desc": "Red wine · Rioja, Spain – 2022\nGlass 105 / Bottle 526"
+   },
+   {
+    "name": "Matilda Nieves Mencía",
+    "price": "172 - 858",
+    "desc": "Red wine · Ribeira Sacra, Spain – 2024\nGlass 172 / Bottle 858"
+   }
+  ]
+ },
+ {
+  "group": "Drinks",
+  "title": "Sangria",
+  "items": [
+   {
+    "name": "Red Sangria",
+    "price": "1 L – 549 / Glass – 160",
+    "desc": "Vodka, vermouth, Triple Sec,\nred wine, orange juice and fruit"
+   },
+   {
+    "name": "Cava Sangria",
+    "price": "1 L – 549 / Glass – 160",
+    "desc": ""
+   }
+  ]
+ },
+ {
+  "group": "Drinks",
+  "title": "BEER",
+  "items": [
+   {
+    "name": "7 Fjell Pilsner / 0.4 - 0.5",
+    "price": "109,- / 135,-",
+    "desc": ""
+   },
+   {
+    "name": "Paradis Tropical IPA",
+    "price": "115,-",
+    "desc": ""
+   },
+   {
+    "name": "Bergen Blanc",
+    "price": "115,-",
+    "desc": ""
+   },
+   {
+    "name": "Småtøs",
+    "price": "110,-",
+    "desc": ""
+   },
+   {
+    "name": "Ginger Ninja Berries",
+    "price": "125,-",
+    "desc": ""
+   },
+   {
+    "name": "Ginger Ninja",
+    "price": "125,-",
+    "desc": ""
+   },
+   {
+    "name": "Juan Moore",
+    "price": "120,-",
+    "desc": ""
+   },
+   {
+    "name": "Bulmers original",
+    "price": "135,-",
+    "desc": ""
+   },
+   {
+    "name": "Bulmers red berries",
+    "price": "135,-",
+    "desc": ""
+   },
+   {
+    "name": "Bucket Deal Juan Moore",
+    "price": "• 4 bottles – 328 • 6 bottles – 492 • 8 bottles – 656",
+    "desc": "• 4 bottles – 328\n• 6 bottles – 492\n• 8 bottles – 656"
+   }
+  ]
+ },
+ {
+  "group": "Drinks",
+  "title": "Mexican beer",
+  "items": [
+   {
+    "name": "Corona",
+    "price": "125,-",
+    "desc": ""
+   },
+   {
+    "name": "sol",
+    "price": "125,-",
+    "desc": ""
+   },
+   {
+    "name": "Modelo",
+    "price": "140,-",
+    "desc": ""
+   },
+   {
+    "name": "Pacífico",
+    "price": "140,-",
+    "desc": ""
+   },
+   {
+    "name": "Juan Moore",
+    "price": "120,-",
+    "desc": ""
+   },
+   {
+    "name": "Michelada",
+    "price": "145,- /160, -/130",
+    "desc": "With Sol – 145\nWith Modelo – 160\nWith Juan Moore – 130"
+   }
+  ]
+ },
+ {
+  "group": "Drinks",
+  "title": "Mixed drinks",
+  "items": [
+   {
+    "name": "Vodka Red Bull",
+    "price": "155,-",
+    "desc": "Vodka and Red Bull."
+   },
+   {
+    "name": "Cuba Libre",
+    "price": "155,-",
+    "desc": "Dark rum, lime and Coca-Cola"
+   },
+   {
+    "name": "Gin & Tonic",
+    "price": "155,-",
+    "desc": "Gin, lime and Fever-Tree tonic."
+   },
+   {
+    "name": "Aperol Spritz",
+    "price": "160,-",
+    "desc": "Aperol, prosecco, orange and soda."
+   }
+  ]
+ },
+ {
+  "group": "Drinks",
+  "title": "COCKTAILS",
+  "items": [
+   {
+    "name": "Margarita/Mezcalita",
+    "price": "160,-",
+    "desc": "Tequila or Mezcal, lime, Triple Sec and salt"
+   },
+   {
+    "name": "Spicy Mango Margarita",
+    "price": "170,-",
+    "desc": "Tequila, lime, Triple Sec, mango and Tabasco."
+   },
+   {
+    "name": "Caipirinha",
+    "price": "160,-",
+    "desc": "Cachaça, lime and sugar."
+   },
+   {
+    "name": "Mojito (Mango, Strawberry, Raspberry, Passion fruit)",
+    "price": "165,-",
+    "desc": "Rum, lime, sugar, mint, soda water."
+   },
+   {
+    "name": "Daiquiri",
+    "price": "160,-",
+    "desc": "Rum, lime, sugar.\nFlavoured: mango, strawberry\nor passion fruit."
+   },
+   {
+    "name": "Moscow Mule",
+    "price": "160,-",
+    "desc": "Vodka, lime, sugar, ginger beer and mint"
+   },
+   {
+    "name": "Chili Martini",
+    "price": "160,-",
+    "desc": "Vodka, lime, sugar, strawberry,\nChambord and habanero."
+   },
+   {
+    "name": "Espresso Martini",
+    "price": "160,-",
+    "desc": "Vodka, sugar, Kahlua and espresso.\nAllergens: Milk (2)"
+   },
+   {
+    "name": "Porn Star Martini",
+    "price": "160,-",
+    "desc": "Vodka, Passoã, passion fruit,\nlime, sugar, prosecco."
+   }
+  ]
+ },
+ {
+  "group": "Drinks",
+  "title": "Alcohol-free",
+  "items": [
+   {
+    "name": "Virgin Mojito",
+    "price": "105,-",
+    "desc": ""
+   },
+   {
+    "name": "Haven",
+    "price": "100,-",
+    "desc": "– Strawberry\n– Mango\n– Maracuyánor"
+   },
+   {
+    "name": "San Miguel 0.0",
+    "price": "85,-",
+    "desc": ""
+   },
+   {
+    "name": "Ginger Beer 0.0",
+    "price": "85,-",
+    "desc": ""
+   },
+   {
+    "name": "Coca-Cola",
+    "price": "60,-",
+    "desc": ""
+   },
+   {
+    "name": "Coca-Cola Zero",
+    "price": "60,-",
+    "desc": ""
+   },
+   {
+    "name": "Sprite",
+    "price": "60,-",
+    "desc": ""
+   },
+   {
+    "name": "Fanta",
+    "price": "60,-",
+    "desc": ""
+   },
+   {
+    "name": "Apple juice",
+    "price": "60,-",
+    "desc": ""
+   },
+   {
+    "name": "Red Bull",
+    "price": "60,-",
+    "desc": ""
+   }
+  ]
+ },
+ {
+  "group": "Drinks",
+  "title": "Coffee",
+  "items": [
+   {
+    "name": "Coffee",
+    "price": "50,-",
+    "desc": ""
+   },
+   {
+    "name": "Coffee with milk",
+    "price": "55,-",
+    "desc": ""
+   },
+   {
+    "name": "Americano",
+    "price": "50,-",
+    "desc": ""
+   },
+   {
+    "name": "Espresso",
+    "price": "30,-",
+    "desc": ""
+   },
+   {
+    "name": "Double Espresso",
+    "price": "45,-",
+    "desc": ""
+   },
+   {
+    "name": "Cappuccino",
+    "price": "55,-",
+    "desc": ""
+   },
+   {
+    "name": "Caffè Latte",
+    "price": "55,-",
+    "desc": ""
+   }
+  ]
+ },
+ {
+  "group": "Drinks",
+  "title": "Tequila / Mezcal",
+  "items": [
+   {
+    "name": "Mezcal Amigos",
+    "price": "140,-",
+    "desc": ""
+   },
+   {
+    "name": "Mezcal Corralejo",
+    "price": "135,-",
+    "desc": ""
+   },
+   {
+    "name": "Mezcal Corralejo Anejo",
+    "price": "135,-",
+    "desc": ""
+   },
+   {
+    "name": "Mezcal 400 Conejos",
+    "price": "125,-",
+    "desc": ""
+   },
+   {
+    "name": "Mezcal Gusano Rojo",
+    "price": "125,-",
+    "desc": ""
+   },
+   {
+    "name": "Don Julio",
+    "price": "125,-",
+    "desc": ""
+   },
+   {
+    "name": "Don Julio Anejo",
+    "price": "125,-",
+    "desc": ""
+   },
+   {
+    "name": "Patrón Silver",
+    "price": "125,-",
+    "desc": ""
+   },
+   {
+    "name": "Patrón Anejo",
+    "price": "125,-",
+    "desc": ""
+   },
+   {
+    "name": "Jose Cuervo",
+    "price": "110,-",
+    "desc": ""
+   },
+   {
+    "name": "Jose Cuervo Especial",
+    "price": "120,-",
+    "desc": ""
+   },
+   {
+    "name": "Olmeca",
+    "price": "110,-",
+    "desc": ""
+   }
+  ]
+ }
+]

@@ -1,0 +1,6 @@
+# Cloudflare Pages: permanente videresendinger (Grubles tiltak 4, steg D punkt 5)
+/menu/                       /en/menu/  301
+/sample-page/                /          301
+/uncategorized/hello-world/  /          301
+/hero-test.html              /          301
+/_src/*                      /          301

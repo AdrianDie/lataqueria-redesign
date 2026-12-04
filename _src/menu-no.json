@@ -1,0 +1,609 @@
+[
+ {
+  "group": "Hovedretter",
+  "title": "Forretter",
+  "items": [
+   {
+    "name": "Ceviche",
+    "price": "265,-",
+    "desc": "Argentinske reker, rødløk, tomat, avokado, lime, koriander, ají, salt, pepper og nachos. Allergener : Skalldyr (1), gluten (2)"
+   },
+   {
+    "name": "Tentempié de Scampis",
+    "price": "135,-",
+    "desc": "Fem mørbankede reker akkompagnert av vår hjemmelagde mangosaus. Allergener : Skalldyr (1)"
+   },
+   {
+    "name": "Nachos de la Casa",
+    "price": "155,-",
+    "desc": "Nachos, cheddarsaus, hjemmelaget guacamole, syltet rødløk, lime, koriander og salsa. Allergener : Melk (2)"
+   },
+   {
+    "name": "Nachos Pico de Gallo",
+    "price": "139,-",
+    "desc": "Klassiske nachos med tradisjonelle meksikanske grønnsaker: tomat, løk, koriander, lime, salt, olje og eddik. Allergener : Ingen"
+   }
+  ]
+ },
+ {
+  "group": "Hovedretter",
+  "title": "Taco´s",
+  "items": [
+   {
+    "name": "Veggie",
+    "price": "267,-",
+    "desc": "Bønner og kikerter, salsa de la casa, mozzarella, guacamole, syltet rødløk, rød pepper, lime og koriander. Allergener : Melk (2)"
+   },
+   {
+    "name": "Al pastor",
+    "price": "281,-",
+    "desc": "Marinert svinekjøtt med hvitløk, ananas, mozzarella, guacamole, lime og koriander. Allergener : Melk (2)"
+   },
+   {
+    "name": "Polo loco",
+    "price": "281,-",
+    "desc": "Hakket kylling, paprika, mozzarella, salsa de la casa, guacamole, syltet rødløk, rød pepper, lime og koriander. Allergener : Melk (2)"
+   },
+   {
+    "name": "Chorizo",
+    "price": "291,-",
+    "desc": "Spansk chorizo, mozzarella, salsa de la casa, guacamole, syltet rødløk, rød pepper, rømme, lime og koriander. Allergener : Melk (2)"
+   },
+   {
+    "name": "Cochinita de Pibil",
+    "price": "291,-",
+    "desc": "Pulled beef, salsa de la casa, syltet rødløk, rød pepper, mozzarella, guacamole, lime og koriander. Allergener : Melk (2)"
+   },
+   {
+    "name": "Carnitas",
+    "price": "291,-",
+    "desc": "Pulled pork, salsa de la casa, mozzarella, hvitløk, ananas, rød pepper, guacamole, lime og koriander. Allergener : Melk (2)"
+   },
+   {
+    "name": "Gambas",
+    "price": "287,-",
+    "desc": "Møre reker med mangosalsa, mozzarella, syltet rødløk, rømme, lime og koriander. Allergener : Skalldyr (1), melk (2)"
+   }
+  ]
+ },
+ {
+  "group": "Hovedretter",
+  "title": "Taco Buffet",
+  "items": [
+   {
+    "name": "– Spis så mye du vil",
+    "price": "449,-",
+    "desc": "Nyt ubegrenset taco i 2 timer!\nVelg fra vårt varierte utvalg av saftige kjøtt- og vegetar-tacos,\nfriske salsas, guacamole og smakfulle nachos.\nTilbudet gjelder fra mandag til torsdag! Kun kr 449,- per person"
+   }
+  ]
+ },
+ {
+  "group": "Hovedretter",
+  "title": "Party Mix",
+  "items": [
+   {
+    "name": "12 stk Tacos",
+    "price": "1199,-",
+    "desc": "En smakfull kombinasjon\nav våre beste tacos!\nInneholder:\n2 x Al Pastor\n2 x Pollo Loco\n2 x Chorizo\n2 x Cochinita de Pibil\n2 x Carnitas\n2 x Gambas"
+   },
+   {
+    "name": "8 stk Quesadilla",
+    "price": "999,-",
+    "desc": "En smakfull kombinasjon\nav våre beste quesadillas!\nInneholder:\n2 x Pollo Loco Quesadilla\n2 x Cochinita de Pibil Quesadilla\n2 x Carnitas Quesadilla\n2 x Al Pastor Quesadilla"
+   },
+   {
+    "name": "5-retters delemeny",
+    "price": "550,-",
+    "desc": "550,- per person\n(min. 2 personer)\nNachos de la casa\nServert med salsa, guacamole,\ncheddar-dip og pico de gallo\n– en perfekt start på kvelden.\nTo typer taco per person\nUtvalg av våre mest populære\nvarianter, fulle av autentiske\nmeksikanske smaker.\nFajitas-plate for to\nRykende varm fajitas med tilbehør og friske grønnsaker\n– laget for deling.\nEnchiladas for to\nSaftige, smakfulle enchiladas\ngratinert med ost.\nCrema Catalana\nVår egen kremet dessert med\nhint av sitrus og karamell."
+   }
+  ]
+ },
+ {
+  "group": "Hovedretter",
+  "title": "Burrito´s",
+  "items": [
+   {
+    "name": "Veggie",
+    "price": "257,-",
+    "desc": "Bønner og kikerter, salsa de la casa, mozzarella, guacamole, syltet rødløk, rød pepper, lime og koriander. Allergener : Melk (2), gluten (5)"
+   },
+   {
+    "name": "Polo loco",
+    "price": "277,-",
+    "desc": "Hakket kylling, paprika, mozzarella, salsa de la casa, guacamole, syltet rødløk, rød pepper, lime og koriander. Allergener : Melk (2), gluten (5)"
+   },
+   {
+    "name": "Al pastor",
+    "price": "277,-",
+    "desc": "Marinert svinekjøtt, hvitløk, ananas, mozzarella, guacamole, lime og koriander. Allergener : Melk (2), gluten (5)"
+   },
+   {
+    "name": "Al pastor spesial",
+    "price": "307,-",
+    "desc": "Marinert svinekjøtt, hvitløk, ananas, mozzarella, guacamole, lime, koriander og bacon. Allergener : Melk (2), gluten (5)"
+   },
+   {
+    "name": "Cochinita de Pibil",
+    "price": "287,-",
+    "desc": "Pulled beef, salsa de la casa, syltet rødløk, rød pepper, mozzarella, guacamole, lime og koriander. Allergener : Melk (2), gluten (5)"
+   }
+  ]
+ },
+ {
+  "group": "Hovedretter",
+  "title": "Quesedilla´s",
+  "items": [
+   {
+    "name": "Veggie",
+    "price": "258,-",
+    "desc": "Fylte quesadillas med mozzarella, blanding av bønner og kikerter, husets saus, rødløk, lime og koriander. Allergener : Melk (2), gluten (5)"
+   },
+   {
+    "name": "Polo loco",
+    "price": "284,-",
+    "desc": "Hakket kylling, mozzarella, salsa de la casa, syltet rødløk, rød pepper, lime og koriander. Allergener : Melk (2), gluten (5)"
+   },
+   {
+    "name": "Cochinita de Pibil",
+    "price": "284,-",
+    "desc": "Pulled beef, salsa de la casa, syltet rødløk, rød pepper, mozzarella, lime og koriander. Allergener : Melk (2), gluten (5)"
+   },
+   {
+    "name": "Carnitas",
+    "price": "284,-",
+    "desc": "Pulled pork, salsa de la casa, mozzarella, ananas, hvitløk, rød pepper, lime og koriander. Allergener : Melk (2), gluten (5)"
+   },
+   {
+    "name": "Al pastor",
+    "price": "284,-",
+    "desc": "Marinert svinekjøtt med hvit løk, ananas, mozzarella, lime og koriander. Allergener : Melk (2), gluten (5)"
+   }
+  ]
+ },
+ {
+  "group": "Hovedretter",
+  "title": "Husets spesialretter",
+  "items": [
+   {
+    "name": "Vegitas",
+    "price": "245,-",
+    "desc": "Grillede, marinerte kikerter og bønner, servert med salsa og guacamole (V).\nAllergener : Melk (2)"
+   },
+   {
+    "name": "Fajitas",
+    "price": "399,-",
+    "desc": "Kylling, chorizo, storfekjøtt, rød løk, paprika, guacamole, chipotle mayo, Salsa de la Casa, 3 tortillas Allergener : Melk (2)"
+   },
+   {
+    "name": "Nachos Cochinita de Pibil",
+    "price": "295,-",
+    "desc": "Pulled beef, Salsa de la Casa, cheddarost, syltet rødløk, rød paprika, mozzarella, guacamole, lime og koriander. Allergener : Melk (2)"
+   },
+   {
+    "name": "Nachos Carnitas",
+    "price": "285,-",
+    "desc": "Pulled pork med Salsa de la Casa,\ncheddarost, mozzarella, hvitløk,\nananas, rød paprika, guacamole,\nlime og koriander. Allergener : Melk (2)"
+   },
+   {
+    "name": "Enchiladas (Chorizo / Vegetar)",
+    "price": "305,-",
+    "desc": "Ovnsbakte maislefser fylt med\nkrydret chorizo eller grønnsaksblanding, toppet med ost og salsa .\nServeres med guacamole, grillet\npaprika og løk, og salsa (mild eller\nspicy).\nAllergener : Melk (2)\n(Glutenfri – inneholder ikke hvete\nnår laget med 100 % maistortilla)"
+   },
+   {
+    "name": "Entrecôte",
+    "price": "399,-",
+    "desc": "Grillet entrecôte servert\nmeksikansk style med:\nVelg mellom mild eller spicy salsa,\nchipotle mayo, grillet paprika og løk,\nguacamole og 3 maistortilla.\nAllergener : Egg, melk (2)"
+   },
+   {
+    "name": "Entrecôte Taco",
+    "price": "339,-",
+    "desc": "Saftig entrecote servert i myke tortillas,\ntoppet med friske grønnsaker,\nguacamole, husets salsa og vår\nsignatursaus. En fyldig og smakrik\ntaco-opplevelse.\nAllergener : melk (2)"
+   }
+  ]
+ },
+ {
+  "group": "Dessert",
+  "title": "Dessert",
+  "items": [
+   {
+    "name": "Churros med Nutella",
+    "price": "129,-",
+    "desc": "Sprø, nyfriterte churros servert med varm\nNutella. En søt avslutning med crunch!\nAllergener : Egg, melk (2) gluten (5) hasselnøtter"
+   },
+   {
+    "name": "Crema Catalana",
+    "price": "159,-",
+    "desc": "Spansk kremdessert med karamellisert\nsukkerlokk og smak av appelsin og\nkanel – vår versjon av crème brûlée.\nAllergener : Egg, melk(2)"
+   }
+  ]
+ },
+ {
+  "group": "Drikke",
+  "title": "Vin/Prosecco",
+  "items": [
+   {
+    "name": "T-Rizzi Prosecco Brut",
+    "price": "120 - 602",
+    "desc": "Musserende · Veneto, Italia\nGlass 120 / Flaske 602"
+   },
+   {
+    "name": "Codorníu Cava Brut Ecológico",
+    "price": "143 - 714",
+    "desc": "Musserende · Catalonia, Spania\nGlass 143 / Flaske 714"
+   },
+   {
+    "name": "Calles Jazz Riesling",
+    "price": "132 - 660",
+    "desc": "Hvitvin · Rheingau, Tyskland – 2024\nGlass 132 / Flaske 660"
+   },
+   {
+    "name": "Quinta do Regueiro Alvarinho Reserva",
+    "price": "177 - 886",
+    "desc": "Hvitvin · Dão, Portugal – 2024\nGlass 177 / Flaske 886"
+   },
+   {
+    "name": "Baron de Ley Lágrima Rosé",
+    "price": "152 - 760",
+    "desc": "Rosévin · Rioja, Spania – 2025\nGlass 152 / Flaske 760"
+   },
+   {
+    "name": "El Coto Crianza",
+    "price": "105 - 526",
+    "desc": "Rødvin · Rioja, Spania – 2022\nGlass 105 / Flaske 526"
+   },
+   {
+    "name": "Matilda Nieves Mencía",
+    "price": "172 - 858",
+    "desc": "Rødvin · Ribeira Sacra, Spania – 2024\nGlass 172 / Flaske 858"
+   }
+  ]
+ },
+ {
+  "group": "Drikke",
+  "title": "Sangria",
+  "items": [
+   {
+    "name": "Rød Sangria",
+    "price": "1L – 549 / Glass – 160",
+    "desc": "Vodka, vermouth, Triple Sec,\nrødvin, appelsinjuice og frukt"
+   },
+   {
+    "name": "Cava Sangria",
+    "price": "1L – 549 / Glass – 160",
+    "desc": ""
+   }
+  ]
+ },
+ {
+  "group": "Drikke",
+  "title": "ØL",
+  "items": [
+   {
+    "name": "7 Fjell Pilsner / 0.4 - 0.5",
+    "price": "109,- / 135,-",
+    "desc": ""
+   },
+   {
+    "name": "Paradis Tropical IPA",
+    "price": "115,-",
+    "desc": ""
+   },
+   {
+    "name": "Bergen Blanc",
+    "price": "115,-",
+    "desc": ""
+   },
+   {
+    "name": "Småtøs",
+    "price": "110,-",
+    "desc": ""
+   },
+   {
+    "name": "Ginger Ninja Berries",
+    "price": "125,-",
+    "desc": ""
+   },
+   {
+    "name": "Ginger Ninja",
+    "price": "125,-",
+    "desc": ""
+   },
+   {
+    "name": "Juan Moore",
+    "price": "120,-",
+    "desc": ""
+   },
+   {
+    "name": "Bulmers original",
+    "price": "135,-",
+    "desc": ""
+   },
+   {
+    "name": "Bulmers red berries",
+    "price": "135,-",
+    "desc": ""
+   },
+   {
+    "name": "Bucket Deal Juan Moore",
+    "price": "• 4 flasker – 328 • 6 flasker – 492 • 8 flasker – 656",
+    "desc": "• 4 flasker – 328\n• 6 flasker – 492\n• 8 flasker – 656"
+   }
+  ]
+ },
+ {
+  "group": "Drikke",
+  "title": "Meksikansk øl",
+  "items": [
+   {
+    "name": "Corona",
+    "price": "125,-",
+    "desc": ""
+   },
+   {
+    "name": "sol",
+    "price": "125,-",
+    "desc": ""
+   },
+   {
+    "name": "Modelo",
+    "price": "140,-",
+    "desc": ""
+   },
+   {
+    "name": "Pacífico",
+    "price": "140,-",
+    "desc": ""
+   },
+   {
+    "name": "Juan Moore",
+    "price": "120,-",
+    "desc": ""
+   },
+   {
+    "name": "Michelada",
+    "price": "145,- /160, -/130",
+    "desc": "Med Sol – 145\nMed Modelo – 160\nMed Juan Moore – 130"
+   }
+  ]
+ },
+ {
+  "group": "Drikke",
+  "title": "Drinker",
+  "items": [
+   {
+    "name": "Vodka Red Bull",
+    "price": "155,-",
+    "desc": "Vodka og Red Bull."
+   },
+   {
+    "name": "Cuba Libre",
+    "price": "155,-",
+    "desc": "Svart rom, lime og Coca-Cola"
+   },
+   {
+    "name": "Gin & Tonic",
+    "price": "155,-",
+    "desc": "Gin, lime og Tonic Fever Tree."
+   },
+   {
+    "name": "Aperol Spritz",
+    "price": "160,-",
+    "desc": "Aperol, prosecco, appelsin og brus."
+   }
+  ]
+ },
+ {
+  "group": "Drikke",
+  "title": "COCKTAILS",
+  "items": [
+   {
+    "name": "Margarita/Mezcalita",
+    "price": "160,-",
+    "desc": "Tequila eller Mezcal, lime, Triple Sec og salt"
+   },
+   {
+    "name": "Spicy Mango Margarita",
+    "price": "170,-",
+    "desc": "Tequila, lime, Triple Sec, mango og Tabasco."
+   },
+   {
+    "name": "Caipirinha",
+    "price": "160,-",
+    "desc": "Cachaça, lime og sukker."
+   },
+   {
+    "name": "Mojito (Mango, Jordbær, Bringebær, Pasjonsfrukt)",
+    "price": "165,-",
+    "desc": "Rom, lime, sukker, mynte, kullsyre."
+   },
+   {
+    "name": "Daiquiri",
+    "price": "160,-",
+    "desc": "Rom, lime, sukker.\nSmakstilsatt: Mango, jordbær\neller pasjonsfrukt."
+   },
+   {
+    "name": "Moscow Mule",
+    "price": "160,-",
+    "desc": "Vodka, lime, sukker, ingefærøl og mynte"
+   },
+   {
+    "name": "Chili Martini",
+    "price": "160,-",
+    "desc": "Vodka, lime, sukker, jordbær,\nChambord og habanero."
+   },
+   {
+    "name": "Espresso Martini",
+    "price": "160,-",
+    "desc": "Vodka, sukker, Kahlua og espresso.\nAllergener: Melk (2)"
+   },
+   {
+    "name": "Porn Star Martini",
+    "price": "160,-",
+    "desc": "Vodka, Passoã, pasjonsfrukt,\nlime, sukker, prosecco."
+   }
+  ]
+ },
+ {
+  "group": "Drikke",
+  "title": "Alkoholfritt",
+  "items": [
+   {
+    "name": "Virgin Mojito",
+    "price": "105,-",
+    "desc": ""
+   },
+   {
+    "name": "Haven",
+    "price": "100,-",
+    "desc": "– Strawberry\n– Mango\n– Maracuyánor"
+   },
+   {
+    "name": "San Miguel 0.0",
+    "price": "85,-",
+    "desc": ""
+   },
+   {
+    "name": "Ginger Beer 0.0",
+    "price": "85,-",
+    "desc": ""
+   },
+   {
+    "name": "Coca-Cola",
+    "price": "60,-",
+    "desc": ""
+   },
+   {
+    "name": "Coca-Cola Zero",
+    "price": "60,-",
+    "desc": ""
+   },
+   {
+    "name": "Sprite",
+    "price": "60,-",
+    "desc": ""
+   },
+   {
+    "name": "Fanta",
+    "price": "60,-",
+    "desc": ""
+   },
+   {
+    "name": "Eplemost",
+    "price": "60,-",
+    "desc": ""
+   },
+   {
+    "name": "Red Bull",
+    "price": "60,-",
+    "desc": ""
+   }
+  ]
+ },
+ {
+  "group": "Drikke",
+  "title": "Kaffe",
+  "items": [
+   {
+    "name": "Kaffe",
+    "price": "50,-",
+    "desc": ""
+   },
+   {
+    "name": "Kaffe med melk",
+    "price": "55,-",
+    "desc": ""
+   },
+   {
+    "name": "Americano",
+    "price": "50,-",
+    "desc": ""
+   },
+   {
+    "name": "Espresso",
+    "price": "30,-",
+    "desc": ""
+   },
+   {
+    "name": "Dobbel Espresso",
+    "price": "45,-",
+    "desc": ""
+   },
+   {
+    "name": "Cappuccino",
+    "price": "55,-",
+    "desc": ""
+   },
+   {
+    "name": "Caffè Latte",
+    "price": "55,-",
+    "desc": ""
+   }
+  ]
+ },
+ {
+  "group": "Drikke",
+  "title": "Tequila / Mezcal",
+  "items": [
+   {
+    "name": "Mezcal Amigos",
+    "price": "140,-",
+    "desc": ""
+   },
+   {
+    "name": "Mezcal Corralejo",
+    "price": "135,-",
+    "desc": ""
+   },
+   {
+    "name": "Mezcal Corralejo Anejo",
+    "price": "135,-",
+    "desc": ""
+   },
+   {
+    "name": "Mezcal 400 Conejos",
+    "price": "125,-",
+    "desc": ""
+   },
+   {
+    "name": "Mezcal Gusano Rojo",
+    "price": "125,-",
+    "desc": ""
+   },
+   {
+    "name": "Don Julio",
+    "price": "125,-",
+    "desc": ""
+   },
+   {
+    "name": "Don Julio Anejo",
+    "price": "125,-",
+    "desc": ""
+   },
+   {
+    "name": "Patrón Silver",
+    "price": "125,-",
+    "desc": ""
+   },
+   {
+    "name": "Patrón Anejo",
+    "price": "125,-",
+    "desc": ""
+   },
+   {
+    "name": "Jose Cuervo",
+    "price": "110,-",
+    "desc": ""
+   },
+   {
+    "name": "Jose Cuervo Especial",
+    "price": "120,-",
+    "desc": ""
+   },
+   {
+    "name": "Olmeca",
+    "price": "110,-",
+    "desc": ""
+   }
+  ]
+ }
+]
