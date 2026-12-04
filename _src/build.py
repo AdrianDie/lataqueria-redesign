@@ -491,20 +491,23 @@ def page_home(ctx):
  </div>
 </section>
 
-<section class="section" aria-labelledby="buffet-h" style="padding-top:0">
- <div class="wrap"><div class="band">
-  {img(ctx, "delemeny", "100vw")}
-  <div class="content">
-   <span class="pill">{"Mandag til torsdag" if no else "Monday to Thursday"}</span>
-   <h2 id="buffet-h" style="margin-top:16px"><a href="{href(ctx,"buffet")}" style="color:inherit;text-decoration:none">Taco buffet</a></h2>
-   <p class="price-tag"><strong>449,-</strong><span>{"per person" if no else "per person"}</span></p>
-   <p>{"Spis så mye du vil i to timer. Kjøtt- og vegetartacos, ferske salsas, guacamole og nachos. Perfekt for venner, familie og jobben." if no else "Eat as much as you like for two hours. Meat and veggie tacos, fresh salsas, guacamole and nachos. Perfect for friends, family and work."}</p>
-   <div class="btn-row">{ext(BOOK, t["book"], ctx)}<a class="btn btn-ghost" href="{href(ctx,"buffet")}">{"Les mer om taco buffet" if no else "More about the taco buffet"}{I["arrow"]}</a></div>
+<section class="buffet-hero" aria-labelledby="buffet-h">
+ <div class="wrap buffet-grid">
+  <div>
+   <h2 id="buffet-h" class="buffet-title"><span class="big">{"Taco-buffé" if no else "Taco buffet"}</span><span class="row"><small>{"fra" if no else "from"}</small> <span class="big">{"mandag" if no else "Monday"}</span></span><span class="row"><small>{"til" if no else "to"}</small> <span class="big">{"torsdag" if no else "Thursday"}</span></span></h2>
+   <p class="lead">{"Spis så mye du vil i hele to timer, for kun 449,- per person. Kjøtt- og vegetartacos, ferske salsas, guacamole og nachos. Perfekt for venner og familie." if no else "Eat as much as you like for two full hours, for just 449,- per person. Meat and veggie tacos, fresh salsas, guacamole and nachos. Perfect for friends and family."}</p>
+   <div class="btn-row">{ext(BOOK, "Book bord til taco buffet" if no else "Book a table for the taco buffet", ctx)}<a class="btn btn-ghost" href="{href(ctx,"buffet")}">Taco buffet{I["arrow"]}</a></div>
   </div>
- </div></div>
+  <svg class="cactus" viewBox="0 0 200 320" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+   <circle cx="150" cy="44" r="18"/><path d="M150 14v-8M150 82v-8M120 44h-8M188 44h-8M129 23l-6-6M177 71l-6-6M129 65l-6 6M177 17l-6 6"/>
+   <path d="M88 300V120a16 16 0 0 1 32 0v180M88 210H66a14 14 0 0 1-14-14v-46a10 10 0 0 1 20 0v40h16M120 180h18v-50a10 10 0 0 1 20 0v56a14 14 0 0 1-14 14h-24"/>
+   <path d="M98 130v160M110 130v160" stroke-dasharray="2 9"/>
+   <path d="M20 300h170M40 300c4-16 10-24 18-30M58 300c-2-12 0-22 6-30M150 300c3-14 9-22 17-27M168 300c-1-10 1-18 6-24"/>
+  </svg>
+ </div>
 </section>
 
-<section class="section" aria-labelledby="mer-h" style="padding-top:0">
+<section class="section" aria-labelledby="mer-h">
  <div class="wrap">
   <div class="section-head"><div><span class="eyebrow">{"Mer enn tacos" if no else "More than tacos"}</span><h2 id="mer-h">{"Til selskap og gaver" if no else "For events and gifts"}</h2></div></div>
   <div class="offers">{offh}</div>
