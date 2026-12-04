@@ -32,16 +32,20 @@
   drawer.addEventListener('click', function (e) { if (e.target.closest('a')) setMenu(false); });
   document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && drawer.classList.contains('open')) setMenu(false); });
 
-  // Herovideo: lastes etter bildet, hoppes over ved redusert bevegelse eller datasparing
+  // Herovideo: lastes etter bildet. Hvis telefonen blokkerer autoavspilling (f.eks. strømsparing på iPhone),
+  // vises bildet i stedet, og videoen startes ved første trykk på siden.
   var media = document.querySelector('.hero-media[data-video]');
-  if (media && window.matchMedia('(prefers-reduced-motion: no-preference)').matches && !(navigator.connection && navigator.connection.saveData)) {
+  if (media && window.matchMedia('(prefers-reduced-motion: no-preference)').matches) {
     var v = document.createElement('video');
     v.muted = true; v.loop = true; v.autoplay = true; v.playsInline = true;
-    v.setAttribute('aria-hidden', 'true');
-    v.poster = media.querySelector('img').currentSrc;
+    v.setAttribute('muted', ''); v.setAttribute('playsinline', ''); v.setAttribute('aria-hidden', 'true');
     v.src = media.getAttribute('data-video');
-    v.addEventListener('playing', function () { media.querySelector('img').style.visibility = 'hidden'; });
+    v.addEventListener('playing', function () { media.classList.add('playing'); });
     media.appendChild(v);
+    var tryPlay = function () { var p = v.play(); if (p && p.catch) p.catch(function () {}); };
+    var onGesture = function () { tryPlay(); ['touchstart', 'click', 'keydown'].forEach(function (e) { document.removeEventListener(e, onGesture); }); };
+    var p = v.play();
+    if (p && p.catch) p.catch(function () { ['touchstart', 'click', 'keydown'].forEach(function (e) { document.addEventListener(e, onGesture, { passive: true }); }); });
   }
 
   // Ukens tilbud: vises én gang per økt, blokkerer aldri innholdet
