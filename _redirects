@@ -5,6 +5,4 @@
 /hero-test.html              /          301
 /_src/*                      /          301
 # Gamle bildeadresser (delingsbilder og Google Bilder) -> nye filer
-/images/hero-bg.webp         /assets/img/bartender.webp  301
-/images/favicon-300x300.png  /assets/img/favicon.png     301
 /images/:file                /assets/img/:file           301
