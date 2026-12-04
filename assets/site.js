@@ -4,6 +4,19 @@
   var onScroll = function () { header.classList.toggle('scrolled', window.scrollY > 40); };
   window.addEventListener('scroll', onScroll, { passive: true }); onScroll();
 
+  // Mega-meny: bytt forhåndsvisning ved hover/fokus på kategori
+  document.querySelectorAll('.mega').forEach(function (m) {
+    var show = function (cat) {
+      m.querySelectorAll('[data-cat]').forEach(function (a) { a.classList.toggle('active', a.dataset.cat === cat); });
+      m.querySelectorAll('[data-pane]').forEach(function (p) { p.classList.toggle('active', p.dataset.pane === cat); });
+    };
+    m.querySelectorAll('[data-cat]').forEach(function (a) {
+      a.addEventListener('mouseenter', function () { show(a.dataset.cat); });
+      a.addEventListener('focus', function () { show(a.dataset.cat); });
+    });
+  });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && document.activeElement.closest('.mega-wrap')) document.activeElement.blur(); });
+
   // Mobilmeny
   var drawer = document.getElementById('drawer');
   var openBtn = document.querySelector('.menu-toggle');

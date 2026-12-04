@@ -192,11 +192,47 @@ def head(ctx, title, desc, schema=None, image="assets/img/delemeny.webp"):
 <body>
 <a class="skip" href="#main">{T[lang]["skip"]}</a>'''
 
+MEGA_IMG = {"forretter": "shrimp-tostada", "starters": "shrimp-tostada", "tacos": "tacos-kjott", "taco-buffet": "bord-tacos",
+            "party-mix": "delemeny", "burritos": "rett-guacamole", "quesadillas": "grillrett", "husets-spesialretter": "nachos-kjott",
+            "house-specials": "nachos-kjott", "dessert": "churros"}
+def mega(ctx, label):
+    """Mega-meny under MENY i hovednavigasjonen (kun desktop). Alle lenker er ekte lenker til /meny/#kategori."""
+    lang, R = ctx["lang"], ctx["R"]; no = lang == "no"
+    menu = load_menu(lang); mp = href(ctx, "menu")
+    drink_group = "Drikke" if no else "Drinks"
+    cols = {"food": "", "drink": ""}; panes = ""
+    for i, s in enumerate(menu):
+        sid = slug(s["title"]); col = "drink" if s["group"] == drink_group else "food"
+        cols[col] += f'<li><a href="{mp}#{sid}" data-cat="{sid}"{" class=active" if i == 0 else ""}>{E(s["title"])}<span aria-hidden="true">›</span></a></li>'
+        if s["title"] == "Taco Buffet":
+            rows = f'<li><span>Taco buffet</span><i></i><b>449,-</b></li>'
+            more = (href(ctx, "buffet"), "Les om taco buffet" if no else "About the taco buffet")
+        elif s["title"] == "Party Mix":
+            rows = "".join(f'<li><span>{E(n)}</span><i></i><b>{E(pz)}</b></li>' for n, pz, _, _ in PACKS[lang])
+            more = (mp + "#party-mix", "Se Party Mix" if no else "See Party Mix")
+        else:
+            rows = "".join(f'<li><span>{E(it["name"])}</span><i></i><b>{E(it["price"])}</b></li>' for it in s["items"][:7])
+            more = (mp + "#" + sid, ("Se alle i " if no else "See all in ") + s["title"].lower())
+        im = MEGA_IMG.get(sid, "cocktail" if col == "drink" else "bord-tacos")
+        panes += (f'<div class="mega-pane{" active" if i == 0 else ""}" data-pane="{sid}">'
+                  f'<div class="mega-banner"><img src="{R}assets/img/{im}-480.webp" alt="" loading="lazy" width="480" height="300"><span>{E(s["title"])}</span></div>'
+                  f'<ul class="mega-rows">{rows}</ul><a class="mega-more" href="{more[0]}">{more[1]} →</a></div>')
+    offers = (f'<a class="mega-offer" href="{href(ctx,"buffet")}"><img src="{R}assets/img/bord-tacos-480.webp" alt="" loading="lazy" width="80" height="80"><span><strong>Taco buffet <b>449,-</b></strong><small>{"Mandag til torsdag" if no else "Monday to Thursday"}</small></span></a>'
+              f'<a class="mega-offer" href="{mp}#party-mix"><img src="{R}assets/img/delemeny-480.webp" alt="" loading="lazy" width="80" height="80"><span><strong>{"5-retters delemeny" if no else "5-course sharing menu"} <b>550,-</b></strong><small>{"Til deling, per person" if no else "For sharing, per person"}</small></span></a>'
+              f'<a class="mega-offer" href="{GIFT}" target="_blank" rel="noopener"><img src="{R}assets/img/churros-dip-480.webp" alt="" loading="lazy" width="80" height="80"><span><strong>{"Gavekort" if no else "Gift cards"}</strong><small>{"Gi bort en smakebit av Mexico" if no else "Give a taste of Mexico"}</small></span></a>')
+    cur = ' aria-current="page"' if ctx["key"] == "menu" else ""
+    return (f'<div class="mega-wrap"><a class="mega-trigger" href="{mp}"{cur} aria-haspopup="true">{label}<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg></a>'
+            f'<div class="mega"><div class="mega-col"><p class="mega-h">{"Mat" if no else "Food"}</p><ul class="mega-cats">{cols["food"]}</ul>'
+            f'<a class="btn btn-primary mega-all" href="{mp}">{"Se hele menyen" if no else "See the full menu"}{I["arrow"]}</a></div>'
+            f'<div class="mega-col"><p class="mega-h">{"Drikke" if no else "Drinks"}</p><ul class="mega-cats">{cols["drink"]}</ul></div>'
+            f'<div class="mega-preview">{panes}</div>'
+            f'<div class="mega-col"><p class="mega-h">{"Tilbud" if no else "Offers"}</p>{offers}</div></div></div>')
+
 def header(ctx):
     lang, key, R = ctx["lang"], ctx["key"], ctx["R"]; t = T[lang]
     other = "en" if lang == "no" else "no"
     other_url = R + PATHS.get(key, PATHS["home"])[other]
-    links = "".join(f'<a href="{href(ctx,k)}"{" aria-current=page" if k==key else ""}>{l}</a>' for k, l in t["nav"])
+    links = "".join(mega(ctx, l) if k == "menu" else f'<a href="{href(ctx,k)}"{" aria-current=page" if k==key else ""}>{l}</a>' for k, l in t["nav"])
     links += f'<a href="{href(ctx,"home","#om-oss" if lang=="no" else "#about")}">{t["about"]}</a>'
     links += f'<a href="#kontakt">{t["contact"]}</a>'
     dlinks = f'<a href="{href(ctx,"home")}">{"Forside" if lang=="no" else "Home"}</a>' + "".join(
