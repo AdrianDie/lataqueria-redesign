@@ -564,11 +564,11 @@ def page_home(ctx):
 </main>
 <aside class="promo" id="promo" hidden aria-label="{"Ukens tilbud" if no else "This week's offer"}">
  <button class="promo-close" type="button" aria-label="{"Lukk" if no else "Close"}">×</button>
- <div class="promo-in">{img(ctx, "bord-tacos", "96px", alt="")}<div>
+ <a class="promo-in" href="{href(ctx,"buffet")}">{img(ctx, "bord-tacos", "96px", alt="")}<div>
   <strong>Taco buffet 449,-</strong>
   <p>{"Spis så mye du vil i 2 timer, mandag til torsdag." if no else "All you can eat for 2 hours, Monday to Thursday."}</p>
-  <a class="link" href="{href(ctx,"buffet")}">{"Les mer" if no else "Read more"} →</a>
- </div></div>
+  <span class="link">{"Les mer" if no else "Read more"} →</span>
+ </div></a>
 </aside>'''
     return title, desc, [restaurant_schema()], body
 
