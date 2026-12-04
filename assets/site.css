@@ -4,7 +4,7 @@
 
 :root{
   --bg:#f6e3d0; --surface:#fbf1e6; --surface-2:#efd9c4; --line:rgba(58,29,22,.14);
-  --cream:#ffefb4; --text:#2d2420; --muted:#5e4f45; --heading:#2a1a14; --accent:#1f6b5c; --bg-rgb:246,227,208; --ink:#1b1918;
+  --cream:#ffefb4; --text:#4a352b; --muted:#6e5a4d; --heading:#7a3420; --accent:#1f6b5c; --bg-rgb:246,227,208; --ink:#1b1918;
   --teal:#47a391; --teal-hi:#5bb8a5; --on-teal:#0f1f1b;
   --radius:18px; --radius-sm:12px; --wrap:1200px;
   --font:"Akrobat",system-ui,-apple-system,"Segoe UI",sans-serif;
@@ -22,7 +22,7 @@ h2{font-size:clamp(34px,5vw,60px)}
 h3{font-size:clamp(22px,2.2vw,28px)}
 p{margin:0 0 1em}
 .wrap{width:min(100% - 40px,var(--wrap));margin-inline:auto}
-.section{padding:clamp(64px,9vw,120px) 0}
+.section{padding:clamp(88px,11vw,150px) 0}
 .eyebrow{display:inline-block;font-weight:800;text-transform:uppercase;letter-spacing:.14em;font-size:15px;color:var(--accent);margin-bottom:14px}
 .lead{font-size:clamp(20px,1.7vw,23px);color:var(--text);max-width:62ch}
 .muted{color:var(--muted)}
@@ -118,7 +118,7 @@ p{margin:0 0 1em}
 @media (max-width:1000px){.cards{grid-template-columns:1fr 1fr}}
 @media (max-width:560px){.cards{grid-template-columns:1fr}}
 
-.section-head{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-bottom:36px}
+.section-head{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-bottom:48px}
 .section-head h2{margin:0}
 
 /* Rett-kort (smakebit av menyen) */
