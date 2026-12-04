@@ -494,9 +494,6 @@ def page_home(ctx):
  </div>
 </section>
 
-<div class="marquee" aria-label="{"Utvalg fra menyen" if no else "From the menu"}">
- <div class="marquee-track"><div style="display:flex;gap:44px">{mq}</div><div style="display:flex;gap:44px" aria-hidden="true">{mq}</div></div>
-</div>
 
 <section class="section" id="{about_id}" aria-labelledby="om-h">
  <div class="wrap split">
@@ -519,7 +516,11 @@ def page_home(ctx):
  </div>
 </section>
 
-<section class="section" aria-labelledby="meny-h" style="padding-top:0">
+<div class="marquee" aria-label="{"Utvalg fra menyen" if no else "From the menu"}">
+ <div class="marquee-track"><div style="display:flex;gap:44px">{mq}</div><div style="display:flex;gap:44px" aria-hidden="true">{mq}</div></div>
+</div>
+
+<section class="section" aria-labelledby="meny-h">
  <div class="wrap">
   <div class="section-head"><div><span class="eyebrow">{"Smakebit" if no else "A taste"}</span><h2 id="meny-h">{"Vår meny" if no else "Our menu"}</h2></div>
    <a class="btn btn-ghost" href="{href(ctx,"menu")}">{"Se hele menyen" if no else "See the full menu"}{I["arrow"]}</a></div>
