@@ -294,7 +294,7 @@ def footer(ctx):
   </div>
   <div class="footer-bottom">
    <span>© {date.today().year} La Taqueria · {t["rights"]}</span>
-   <span>{t["credit"]} <a href="https://dmarketing.no" target="_blank" rel="noopener">Dietrichs Marketing</a></span>
+   <span>{t["credit"]} <a href="https://etdconsulting.no" target="_blank" rel="noopener">ETD Consulting</a></span>
   </div>
  </div>
 </footer>
