@@ -51,9 +51,9 @@ ALT = {
   "grillrett": "Grillrett med paprika, lime og koriander",
   "bord-tacos": "Bord dekket med tacos, guacamole og chili",
   "nachos-chili": "Nachos med guacamole og grønn chili",
-  "delemeny": "Meksikansk delemeny med tacos og lime sett ovenfra",
-  "nachos-kjott": "Nachos med kjøtt, salsa og rød paprika",
-  "tacos-kjott": "Tacos med kjøtt og syltet rødløk",
+  "delemeny": "Delemeny med tacos, fajitas, enchiladas, tortillas og dessert sett ovenfra",
+  "nachos-kjott": "Nachos med kjøtt, ostesaus, syltet rødløk og lime",
+  "tacos-kjott": "Tre tacos med kjøtt, koriander og syltet rødløk",
   "tostada": "Tostada med guacamole, lime og paprika",
   "churros-dip": "Churros med dip hos La Taqueria",
   "bartender-bar": "Bartender skjenker cocktail i baren hos La Taqueria",
@@ -61,12 +61,13 @@ ALT = {
   "rett-guacamole": "Varm rett med guacamole, syltet rødløk og grillet lime",
   "loaded-nachos": "Nachos de la Casa med ostesaus og syltet rødløk",
   "taco-hand": "Al Pastor-taco med fersk lime",
-  "shrimp-tostada": "Ceviche med reker servert på tostada",
-  "churros": "Sprø churros med sjokoladesaus",
-  "spread-2": "Bord med reketacos, jalapeños, guacamole og nachos",
-  "spread-1": "Bord fylt med tostadas, reker, guacamole og nachos",
-  "spread-3": "Tostadas og nachos servert med friske chilier",
-  "spread-avocado": "Avokado, reketostadas og nachos på bordet",
+  "shrimp-tostada": "Reker med koriander og lime på sprø maistortilla",
+  "churros": "Sprø churros på tallerken",
+  "spread-2": "Bord fylt med tacos, nachos og cocktails sett ovenfra",
+  "spread-1": "Bord med tacos, tortillas, enchiladas og fajitas til deling",
+  "skaal": "Fire venner skåler med sangria hos La Taqueria",
+  "spread-3": "Nachos, tacos og cocktails på bordet",
+  "spread-avocado": "Reketacos, nachos og cocktails på bordet",
   "clean-tostadas": "To reketostadas med syltet rødløk og koriander",
   "nachos-salsa": "Nachos med fersk pico de gallo og lime",
   "cocktail": "Cocktail blandes i baren hos La Taqueria",
@@ -77,9 +78,9 @@ ALT = {
   "grillrett": "Grilled dish with peppers, lime and coriander",
   "bord-tacos": "Table set with tacos, guacamole and chilli",
   "nachos-chili": "Nachos with guacamole and green chilli",
-  "delemeny": "Mexican sharing menu with tacos and lime seen from above",
-  "nachos-kjott": "Nachos with meat, salsa and red pepper",
-  "tacos-kjott": "Tacos with meat and pickled red onion",
+  "delemeny": "Sharing menu with tacos, fajitas, enchiladas, tortillas and dessert seen from above",
+  "nachos-kjott": "Nachos with meat, cheese sauce, pickled red onion and lime",
+  "tacos-kjott": "Three tacos with meat, coriander and pickled red onion",
   "tostada": "Tostada with guacamole, lime and peppers",
   "churros-dip": "Churros with dip at La Taqueria",
   "bartender-bar": "Bartender pouring a cocktail at the bar at La Taqueria",
@@ -87,12 +88,13 @@ ALT = {
   "rett-guacamole": "Hot dish with guacamole, pickled red onion and grilled lime",
   "loaded-nachos": "Nachos de la Casa with cheese sauce and pickled red onion",
   "taco-hand": "Al Pastor taco with fresh lime",
-  "shrimp-tostada": "Prawn ceviche served on a tostada",
-  "churros": "Crispy churros with chocolate sauce",
-  "spread-2": "Table with prawn tacos, jalapeños, guacamole and nachos",
-  "spread-1": "Table full of tostadas, prawns, guacamole and nachos",
-  "spread-3": "Tostadas and nachos served with fresh chillies",
-  "spread-avocado": "Avocado, prawn tostadas and nachos on the table",
+  "shrimp-tostada": "Prawns with coriander and lime on a crispy corn tortilla",
+  "churros": "Crispy churros on a plate",
+  "spread-2": "Table full of tacos, nachos and cocktails seen from above",
+  "spread-1": "Table with tacos, tortillas, enchiladas and fajitas for sharing",
+  "skaal": "Four friends toasting with sangria at La Taqueria",
+  "spread-3": "Nachos, tacos and cocktails on the table",
+  "spread-avocado": "Prawn tacos, nachos and cocktails on the table",
   "clean-tostadas": "Two prawn tostadas with pickled red onion and coriander",
   "nachos-salsa": "Nachos with fresh pico de gallo and lime",
   "cocktail": "Cocktail being mixed at the La Taqueria bar",
@@ -221,7 +223,7 @@ def mega(ctx, label):
                   f'<ul class="mega-rows">{rows}</ul><a class="mega-more" href="{more[0]}">{more[1]} →</a></div>')
     offers = (f'<a class="mega-offer" href="{href(ctx,"buffet")}"><img src="{R}assets/img/bord-tacos-480.webp" alt="" loading="lazy" width="80" height="80"><span><strong>Taco buffet <b>449,-</b></strong><small>{"Mandag til torsdag" if no else "Monday to Thursday"}</small></span></a>'
               f'<a class="mega-offer" href="{mp}#party-mix"><img src="{R}assets/img/delemeny-480.webp" alt="" loading="lazy" width="80" height="80"><span><strong>{"5-retters delemeny" if no else "5-course sharing menu"} <b>550,-</b></strong><small>{"Til deling, per person" if no else "For sharing, per person"}</small></span></a>'
-              f'<a class="mega-offer" href="{GIFT}" target="_blank" rel="noopener"><img src="{R}assets/img/spread-3-480.webp" alt="" loading="lazy" width="80" height="80"><span><strong>{"Gavekort" if no else "Gift cards"}</strong><small>{"Gi bort en smakebit av Mexico" if no else "Give a taste of Mexico"}</small></span></a>')
+              f'<a class="mega-offer" href="{GIFT}" target="_blank" rel="noopener"><img src="{R}assets/img/skaal-480.webp" alt="" loading="lazy" width="80" height="80"><span><strong>{"Gavekort" if no else "Gift cards"}</strong><small>{"Gi bort en smakebit av Mexico" if no else "Give a taste of Mexico"}</small></span></a>')
     cur = ' aria-current="page"' if ctx["key"] == "menu" else ""
     return (f'<div class="mega-wrap"><a class="mega-trigger" href="{mp}"{cur} aria-haspopup="true">{label}<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg></a>'
             f'<div class="mega"><div class="mega-col"><p class="mega-h">{"Mat" if no else "Food"}</p><ul class="mega-cats">{cols["food"]}</ul>'
@@ -467,7 +469,7 @@ def page_home(ctx):
     offers = [
       (href(ctx, "catering"), "spread-2", "Catering" , "Tacobokser og delemenyer til bedriftsfest, bursdag og bryllup. Hent selv eller få det levert." if no else "Taco boxes and sharing menus for office parties, birthdays and weddings. Pick up or have it delivered.", "Se cateringmenyen" if no else "See catering", False),
       (href(ctx, "menu", "#party-mix"), "delemeny", "5-retters delemeny" if no else "5-course sharing menu", "Nachos, to typer taco, fajitas, enchiladas og Crema Catalana. 550,- per person." if no else "Nachos, two kinds of taco, fajitas, enchiladas and Crema Catalana. 550,- per person.", "Se menyen" if no else "See the menu", False),
-      (GIFT, "spread-3", "Gavekort" if no else "Gift cards", "En smakebit av Mexico til noen som fortjener det." if no else "A taste of Mexico for someone who deserves it.", "Kjøp gavekort" if no else "Buy a gift card", True),
+      (GIFT, "skaal", "Gavekort" if no else "Gift cards", "En smakebit av Mexico til noen som fortjener det." if no else "A taste of Mexico for someone who deserves it.", "Kjøp gavekort" if no else "Buy a gift card", True),
     ]
     offh = ""
     for u, im, h, p, more, external in offers:
