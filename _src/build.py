@@ -2,6 +2,7 @@
 """Bygger alle sidene til lataqueria.no som ferdig statisk HTML.
 Kjør fra repo-roten:  python _src/build.py
 Menydata: _src/menu-no.json og _src/menu-en.json. Endre der, og bygg på nytt."""
+import sys
 import json, os, re, html
 from datetime import date
 from PIL import Image
@@ -26,6 +27,7 @@ PATHS = {
     "menu":     {"no": "meny/",       "en": "en/menu/"},
     "buffet":   {"no": "tacobuffet/", "en": "en/taco-buffet/"},
     "catering": {"no": "catering/",   "en": "en/catering/"},
+    "privacy":  {"no": "personvern/", "en": "en/privacy/"},
 }
 
 # ---------- ikoner ----------
@@ -188,12 +190,10 @@ def head(ctx, title, desc, schema=None, image="assets/img/delemeny.webp"):
 <link rel="preload" href="{R}assets/fonts/akrobat-regular.woff2" as="font" type="font/woff2" crossorigin>
 {preload}
 <link rel="stylesheet" href="{R}assets/site.css">
-<!-- Google Tag Manager (eneste beholder: restaurantens egen med Google Ads + Clarity). Samtykke (Consent Mode v2) legges inn her senere. -->
-<script>(function(w,d,s,l,i){{w[l]=w[l]||[];w[l].push({{'gtm.start':new Date().getTime(),event:'gtm.js'}});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);}})(window,document,'script','dataLayer','GTM-5LQPPPJV');</script>
+<script src="{R}assets/samtykke.js"></script>
 {sch}
 </head>
 <body>
-<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-5LQPPPJV" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <a class="skip" href="#main">{T[lang]["skip"]}</a>'''
 
 MEGA_IMG = {"forretter": "shrimp-tostada", "starters": "shrimp-tostada", "tacos": "tacos-kjott", "taco-buffet": "bord-tacos",
@@ -296,6 +296,7 @@ def footer(ctx):
   </div>
   <div class="footer-bottom">
    <span>© {date.today().year} La Taqueria · {t["rights"]}</span>
+   <span><a href="{href(ctx, "privacy")}">{"Personvern" if lang=="no" else "Privacy"}</a></span>
    <span>{t["credit"]} <a href="https://etdconsulting.no" target="_blank" rel="noopener">ETD Consulting</a></span>
   </div>
  </div>
@@ -324,7 +325,7 @@ def visit(ctx):
    <div class="btn-row">{ext(MAPS_DIR, "Veibeskrivelse" if no else "Get directions", ctx, "btn btn-ghost")}<a class="btn btn-ghost" href="{TEL}">{TEL_SHOW}</a></div>
   </div>
   <iframe class="map" title="{"Kart som viser La Taqueria i Engen 8, Bergen" if no else "Map showing La Taqueria at Engen 8, Bergen"}" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
-   src="https://www.google.com/maps?q=La%20Taqueria%2C%20Engen%208%2C%205011%20Bergen&amp;output=embed"></iframe>
+   data-kart="https://www.google.com/maps?q=La%20Taqueria%2C%20Engen%208%2C%205011%20Bergen&amp;output=embed"></iframe>
  </div>
 </section>'''
 
@@ -723,6 +724,22 @@ def page_catering(ctx):
 </main>'''
     return title, desc, [schema, faq_schema(qas)], body
 
+def page_privacy(ctx):
+    # Teksten ligger i website-mirrors/_samtykke/tekst.py og er felles for alle restaurantene
+    sys.path.insert(0, os.path.join(os.path.dirname(ROOT), "_samtykke"))
+    import bygg
+    no = ctx["lang"] == "no"
+    title = "Personvern og informasjonskapsler" if no else "Privacy and cookies"
+    desc = "Slik bruker La Taqueria personopplysninger og informasjonskapsler." if no else "How La Taqueria uses personal data and cookies."
+    body = f'''
+{bygg.PV_CSS.replace("__R__", "999px")}
+<main id="main">
+<div class="pv-topp"><div class="wrap"><h1>{title}</h1></div></div>
+<div class="pv"><div class="wrap"><div class="pv-t">{bygg.artikkel(bygg.for_sprak(bygg.klar("lataqueria"), not no), not no)}
+</div></div></div>
+</main>'''
+    return title + " | La Taqueria", desc, [], body
+
 def page_404(ctx):
     no = True; t = T["no"]
     body = f'''
@@ -743,7 +760,7 @@ def write(path, text):
     print("skrev", path)
 
 def build():
-    pages = {"home": page_home, "menu": page_menu, "buffet": page_buffet, "catering": page_catering}
+    pages = {"home": page_home, "menu": page_menu, "buffet": page_buffet, "catering": page_catering, "privacy": page_privacy}
     for key, fn in pages.items():
         for lang in ("no", "en"):
             p = PATHS[key][lang]

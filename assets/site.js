@@ -74,6 +74,7 @@
   window.dataLayer = window.dataLayer || [];
   var gtag = function () { window.dataLayer.push(arguments); };
   document.addEventListener('click', function (e) {
+    if (!window.samtykkeTil || !window.samtykkeTil('ads')) return;
     var a = e.target.closest('a[href]');
     if (!a) return;
     var label = a.href.indexOf('booking.gastroplanner.no') > -1 ? 'uM2TCI3TtpccEIGElrQo'
