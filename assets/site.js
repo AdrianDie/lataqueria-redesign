@@ -68,4 +68,16 @@
       setTimeout(function () { promo.hidden = true; }, 500);
     });
   }
+
+  // Google Ads: klikk på bord og levering måles på lenken, ikke knappeteksten.
+  // Tag Manager skiller store og små bokstaver og traff ikke knappene som vises med store bokstaver.
+  window.dataLayer = window.dataLayer || [];
+  var gtag = function () { window.dataLayer.push(arguments); };
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest('a[href]');
+    if (!a) return;
+    var label = a.href.indexOf('booking.gastroplanner.no') > -1 ? 'uM2TCI3TtpccEIGElrQo'
+      : a.href.indexOf('wolt.com') > -1 ? 'pt0NCIy4ppccEIGElrQo' : '';
+    if (label) gtag('event', 'conversion', { send_to: 'AW-10846831105/' + label });
+  });
 })();
